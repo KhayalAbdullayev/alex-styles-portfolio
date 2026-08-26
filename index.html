@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alex Styles - UI/UX Designer & Front-End Developer Portfolio">
+    <title>Alex Styles | UI/UX Designer & Front-End Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <nav class="nav-container" role="navigation" aria-label="Main navigation">
+            <a href="#hero" class="nav-logo" aria-label="Alex Styles - Home">
+                <span class="logo-text">AS</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><button class="nav-link nav-cta" onclick="openContactModal()" aria-haspopup="dialog">Contact</button></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-greeting">Hi, I'm</span>
+                    <span class="hero-name">Alex Styles</span>
+                </h1>
+                <p class="hero-subtitle">UI/UX Designer & Front-End Developer</p>
+                <p class="hero-description">Crafting beautiful, accessible, and user-centered digital experiences that make a difference.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <button class="btn btn-secondary" onclick="openContactModal()">Get In Touch</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-avatar">
+                    <div class="avatar-placeholder">
+                        <svg viewBox="0 0 100 100" class="avatar-icon" aria-hidden="true">
+                            <circle cx="50" cy="35" r="20" fill="currentColor"/>
+                            <path d="M20 85 Q50 55 80 85" fill="currentColor"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">I'm a passionate UI/UX Designer and Front-End Developer with 5+ years of experience creating intuitive digital products. I believe in the power of thoughtful design to solve complex problems and create meaningful connections.</p>
+                        <p class="about-detail">My approach combines user research, visual design, and clean code to deliver experiences that are both beautiful and functional. I specialize in building responsive web applications that prioritize accessibility, performance, and user delight.</p>
+                        <p class="about-philosophy">When I'm not designing or coding, you'll find me exploring new design trends, contributing to open-source projects, or mentoring aspiring designers and developers.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card" tabindex="0" role="article">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <svg viewBox="0 0 400 300" aria-hidden="true">
+                                    <rect width="400" height="300" fill="currentColor" opacity="0.1"/>
+                                    <text x="200" y="150" text-anchor="middle" fill="currentColor" opacity="0.5" font-size="24">E-Commerce Platform</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Platform</h3>
+                            <p class="project-description">A modern shopping experience with seamless checkout flow and personalized recommendations.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag" data-tooltip="React - A JavaScript library for building user interfaces">React</span>
+                                <span class="tech-tag" data-tooltip="Node.js - JavaScript runtime built on Chrome's V8 engine">Node.js</span>
+                                <span class="tech-tag" data-tooltip="MongoDB - A document-oriented NoSQL database">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View live demo of E-Commerce Platform">Live Demo</a>
+                                <a href="#" class="project-link" aria-label="View source code for E-Commerce Platform">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" tabindex="0" role="article">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <svg viewBox="0 0 400 300" aria-hidden="true">
+                                    <rect width="400" height="300" fill="currentColor" opacity="0.1"/>
+                                    <text x="200" y="150" text-anchor="middle" fill="currentColor" opacity="0.5" font-size="24">Task Management App</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Task Management App</h3>
+                            <p class="project-description">Collaborative project management tool with real-time updates and intuitive kanban boards.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag" data-tooltip="Vue.js - The Progressive JavaScript Framework">Vue.js</span>
+                                <span class="tech-tag" data-tooltip="Firebase - Google's mobile and web application development platform">Firebase</span>
+                                <span class="tech-tag" data-tooltip="Tailwind CSS - A utility-first CSS framework">Tailwind</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View live demo of Task Management App">Live Demo</a>
+                                <a href="#" class="project-link" aria-label="View source code for Task Management App">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" tabindex="0" role="article">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <svg viewBox="0 0 400 300" aria-hidden="true">
+                                    <rect width="400" height="300" fill="currentColor" opacity="0.1"/>
+                                    <text x="200" y="150" text-anchor="middle" fill="currentColor" opacity="0.5" font-size="24">Health & Fitness Tracker</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Health & Fitness Tracker</h3>
+                            <p class="project-description">Comprehensive wellness app with workout plans, nutrition tracking, and progress analytics.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag" data-tooltip="React Native - Build native mobile apps with React">React Native</span>
+                                <span class="tech-tag" data-tooltip="GraphQL - A query language for APIs">GraphQL</span>
+                                <span class="tech-tag" data-tooltip="PostgreSQL - The world's most advanced open source database">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View live demo of Health & Fitness Tracker">Live Demo</a>
+                                <a href="#" class="project-link" aria-label="View source code for Health & Fitness Tracker">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card" tabindex="0" role="article">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <svg viewBox="0 0 400 300" aria-hidden="true">
+                                    <rect width="400" height="300" fill="currentColor" opacity="0.1"/>
+                                    <text x="200" y="150" text-anchor="middle" fill="currentColor" opacity="0.5" font-size="24">Design System</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Design System</h3>
+                            <p class="project-description">Scalable component library with documentation, ensuring consistency across products.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag" data-tooltip="Figma - Collaborative interface design tool">Figma</span>
+                                <span class="tech-tag" data-tooltip="Storybook - UI component development environment">Storybook</span>
+                                <span class="tech-tag" data-tooltip="TypeScript - JavaScript with syntax for types">TypeScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View live demo of Design System">Live Demo</a>
+                                <a href="#" class="project-link" aria-label="View source code for Design System">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Design</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">UI/UX Design</li>
+                            <li class="skill-item">User Research</li>
+                            <li class="skill-item">Wireframing & Prototyping</li>
+                            <li class="skill-item">Design Systems</li>
+                            <li class="skill-item">Accessibility (WCAG 2.1)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Front-End</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">HTML5 & CSS3</li>
+                            <li class="skill-item">JavaScript (ES6+)</li>
+                            <li class="skill-item">React / Vue.js</li>
+                            <li class="skill-item">TypeScript</li>
+                            <li class="skill-item">Tailwind CSS</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Tools</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Figma</li>
+                            <li class="skill-item">Adobe Creative Suite</li>
+                            <li class="skill-item">Git & GitHub</li>
+                            <li class="skill-item">VS Code</li>
+                            <li class="skill-item">Chrome DevTools</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Soft Skills</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Problem Solving</li>
+                            <li class="skill-item">Communication</li>
+                            <li class="skill-item">Team Collaboration</li>
+                            <li class="skill-item">Project Management</li>
+                            <li class="skill-item">Continuous Learning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">AS</span>
+                    <p class="footer-tagline">Designing with purpose, coding with passion.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="GitHub Profile">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn Profile">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.586c.5-.878 1.5-1.78 3.095-1.78 2.878 0 3.402 1.895 3.402 4.358v6.313zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter Profile">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Dribbble Profile">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.994 2.525-5.81 4.075.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.23-6.42z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <p class="footer-copyright">&copy; 2024 Alex Styles. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <dialog id="contactModal" class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" onclick="closeContactModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeContactModal()" aria-label="Close contact modal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+            <h2 id="modalTitle" class="modal-title">Get In Touch</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" id="name" name="name" class="form-input" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name="email" class="form-input" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input type="text" id="subject" name="subject" class="form-input" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" class="form-textarea" rows="5" required aria-required="true"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+        </div>
+    </dialog>
+
+    <script>
+        // Contact Modal Functions
+        function openContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.showModal();
+            document.body.style.overflow = 'hidden';
+            modal.querySelector('input').focus();
+        }
+
+        function closeContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.close();
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on ESC key
+        document.getElementById('contactModal').addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeContactModal();
+            }
+        });
+
+        // Form submission handler
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I\'ll get back to you soon.');
+            closeContactModal();
+            e.target.reset();
+        }
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+            mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
+            navLinks.classList.toggle('active');
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    navLinks.classList.remove('active');
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+        // Keyboard navigation for project cards
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    card.querySelector('.project-link').click();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
